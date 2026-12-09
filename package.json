@@ -5,7 +5,8 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build"
+    "build": "vite build",
+    "build:static": "vite build && cp vercel.dist.json dist/vercel.json"
   },
   "dependencies": {
     "react": "^19.0.0",

@@ -21,3 +21,13 @@ npm run dev   # http://localhost:5174/?products=segments,campaigns
 ```bash
 GDS_PATH=/path/to/growth-design-system npm run dev
 ```
+
+## Deploy (Vercel)
+
+The build imports the sibling `growth-design-system` checkout, so it can't build on Vercel from this
+repo alone. Build locally and deploy the static output:
+
+```bash
+npm run build:static
+cd dist && npx vercel        # add --prod for production
+```
